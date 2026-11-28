@@ -21,7 +21,7 @@ from sadnm.uniform_flow import (
 )
 from sadnm.temporal import KERNELS, ou_kernel
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "TemporalParams", "SADnmResult", "run_reach", "smooth_reach", "fit_temporal",

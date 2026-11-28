@@ -76,3 +76,7 @@ The Confluence FLPE wrapper (entry point + Dockerfile) lives in the [Confluence 
 ## Disclaimer
 
 Some of the unit tests were developed with the help of an LLM (Claude). See commit history for details.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

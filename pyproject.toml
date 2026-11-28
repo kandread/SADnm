@@ -1,10 +1,11 @@
 [project]
 name = "sadnm"
-version = "0.1.0"
+version = "1.0.0"
 description = "SADnm - SWOT Algorithm for Discharge: per-reach river discharge from SWOT via uniform-flow inversion + temporal GP assimilation."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Proprietary" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Kostas Andreadis", email = "kandread@umass.edu" }]
 dependencies = [
     "numpy>=1.24",
