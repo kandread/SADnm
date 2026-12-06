@@ -1,13 +1,14 @@
 """
 Frozen SADnm deployment configuration.
 
-The Stage-2 GP hyper-parameters are calibrated offline, on the training
-gauges (scripts/calibrate_sadnm.py) and packaged here as constants. Deployment
-loads these and never refits. A SADnm module run needs no gauge data.
+The Stage-2 GP hyper-parameters are calibrated offline on the SVS training
+gauges and packaged here as constants. The calibration script and its reach list
+are not part of this package; they are archived with the scripts of the SADnm
+GMD paper (scripts/calibrate_sadnm.py). Deployment loads these and never refits.
+A SADnm module run needs no gauge data.
 
-`configs/sadnm_params.json` is the artifact (written by the
-calibration script); the constants below are the checked-in fallback / default
-and must match it. The calibration script overwrites the JSON.
+`sadnm/sadnm_params.json` is the artifact (written by the calibration script);
+the constants below are the checked-in fallback / default and must match it.
 """
 
 import dataclasses
@@ -19,7 +20,7 @@ from sadnm.uniform_flow import InversionConfig
 
 CONFIG_PATH = Path(__file__).resolve().parent / 'sadnm_params.json'
 
-# calibrated on 130 training gauges matching configs/sadnm_params.json
+# calibrated on 130 training gauges; must match sadnm/sadnm_params.json
 DEFAULT_TEMPORAL = TemporalParams(sigma_proc=0.398, tau=5.62, sigma_obs=0.305)
 DEFAULT_KERNEL = 'ou'
 
